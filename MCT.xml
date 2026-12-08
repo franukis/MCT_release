@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>1.3.4</version>
-    <url>https://github.com/franukis/MCT_release/releases/download/v1.3.4/MCT_Setup.exe</url>
+    <version>1.3.5</version>
+    <url>https://github.com/franukis/MCT_release/releases/download/v1.3.5/MCT_Setup.exe</url>
     <changelog>https://franukis.github.io/MCT_release/changelog.html</changelog>
     <mandatory>false</mandatory>
 </item>
